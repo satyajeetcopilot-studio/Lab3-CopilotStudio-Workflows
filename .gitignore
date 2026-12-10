@@ -1,0 +1,16 @@
+# Salesforce CLI local data
+.sf/
+.sfdx/
+
+# Office lock and temp files
+~$*
+*.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Secrets
+.env
